@@ -195,10 +195,10 @@ Les graphiques suivent la démarche du notebook : **comprendre la série → pos
 
 #### 1.5 · Mémoire de la série : ACF et PACF
 
-
 <p align="center">
   <img src="https://raw.githubusercontent.com/kabangesylvain-ui/prevision-prix-electricite/main/image/autocoleration.png" alt="Autocorrélation et autocorrélation partielle" width="90%">
 </p>
+
 | | |
 |---|---|
 | 👁️ **Observation** | L'**ACF** démarre à environ **0,92** et décroît très lentement jusqu'à environ **0,40 à 60 jours**. La **PACF** a un pic dominant au décalage 1 (environ 0,92), puis de petits pics (autour des décalages 3 et 7). |
