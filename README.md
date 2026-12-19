@@ -4,7 +4,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=20&pause=1200&color=F7B733&center=true&vCenter=true&width=820&lines=1+897+jours+de+prix+%C2%B7+sept.+2021+%E2%86%92+nov.+2026;6+m%C3%A9thodes+compar%C3%A9es+sur+30+jours+cach%C3%A9s;Test+%C3%A9quitable+%C2%B7+aucune+fuite+d'information;Un+mod%C3%A8le+simple+est-il+battu+par+un+LSTM+%3F" alt="Texte animé">
 
-<br>
+<br> 
 
 ![Python](https://img.shields.io/badge/Python-3.10+-3776AB?logo=python&logoColor=white)
 ![pandas](https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white)
@@ -195,10 +195,10 @@ Les graphiques suivent la démarche du notebook : **comprendre la série → pos
 
 #### 1.5 · Mémoire de la série : ACF et PACF
 
-<p align="center">
-  <img src="image/autocoloration.png" alt="Autocorrélation et autocorrélation partielle" width="90%">
-</p>
 
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kabangesylvain-ui/prevision-prix-electricite/main/image/autocoleration.png" alt="Autocorrélation et autocorrélation partielle" width="90%">
+</p>
 | | |
 |---|---|
 | 👁️ **Observation** | L'**ACF** démarre à environ **0,92** et décroît très lentement jusqu'à environ **0,40 à 60 jours**. La **PACF** a un pic dominant au décalage 1 (environ 0,92), puis de petits pics (autour des décalages 3 et 7). |
